@@ -1,0 +1,52 @@
+// =========================
+// COLOR PALETTE
+// =========================
+$color-blue: #0033cc;      // Deep cinematic blue
+$color-yellow: #ffcc00;    // Bright highlight yellow
+$color-red: #cc0000;       // Strong accent red
+$color-white: #ffffff;     // Clean white
+
+// Optional darker/lighter tones
+$color-blue-dark: #001a66;
+$color-yellow-light: #ffe066;
+$color-red-dark: #990000;
+$color-grey: #f2f2f2;
+
+// =========================
+// TYPOGRAPHY
+// =========================
+$font-heading: "Arial", sans-serif;
+$font-body: "Georgia", serif;
+
+$font-size-h1: 2.5rem;
+$font-size-h2: 2rem;
+$font-size-h3: 1.4rem;
+$font-size-body: 1rem;
+
+// =========================
+// SPACING SYSTEM
+// =========================
+$space-xs: 0.5rem;
+$space-sm: 1rem;
+$space-md: 2rem;
+$space-lg: 3rem;
+$space-xl: 5rem;
+
+// =========================
+// BORDERS & RADIUS
+// =========================
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-lg: 20px;
+
+// =========================
+// SHADOWS
+// =========================
+$shadow-soft: 0 4px 10px rgba(0, 0, 0, 0.15);
+$shadow-strong: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+// =========================
+// TRANSITIONS
+// =========================
+$transition-fast: 0.2s ease-in-out;
+$transition-medium: 0.4s ease;

@@ -1,0 +1,69 @@
+@use 'variables' as *;
+
+
+
+/* Heading mixin */
+@mixin heading-text {
+  font-family: $font-heading;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+  color: $color-yellow;
+}
+
+/* Body text mixin */
+@mixin body-text {
+  font-family: $font-body;
+  font-size: $font-size-body;
+  line-height: 1.6;
+  color: $color-white;
+}
+@mixin cinematic-btn($bg, $color: $color-white) {
+  background: $bg;
+  color: $color;
+  padding: 0.8rem 1.6rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: 0.3s ease;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+  }
+}
+@mixin section-padding($top: 5rem, $bottom: 5rem) {
+  padding: $top 2rem $bottom 2rem;
+}
+
+@mixin cinematic-gradient($color1, $color2) {
+  background: linear-gradient(135deg, $color1, $color2);
+}
+@mixin flip-card-base($width: 250px, $height: 300px) {
+  width: $width;
+  height: $height;
+  perspective: 1000px;
+}
+
+@mixin flip-inner {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s ease;
+  transform-style: preserve-3d;
+}
+
+@mixin flip-front-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  @include flex-center(column);
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+@mixin flip-back {
+  transform: rotateY(180deg);
+}

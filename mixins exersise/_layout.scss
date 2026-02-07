@@ -1,0 +1,199 @@
+@use 'variables' as *;
+
+/* =========================
+   BODY SECTION STYLING
+   ========================= */
+
+body {
+  background-color: $color-blue-dark;
+  color: $color-white;
+  font-family: $font-body;
+  font-size: $font-size-body;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: $space-xl $space-md;
+  text-align: center;
+  box-shadow: $shadow-soft;
+
+  h1 {
+    font-family: $font-heading;
+    font-size: $font-size-h1;
+    font-weight: 700;
+    color: $color-yellow;
+    margin-bottom: $space-sm;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: $font-size-body;
+    max-width: 700px;
+    margin: 0 auto;
+    color: $color-white;
+  }
+}
+
+/* ABOUT SECTION */
+.about {
+  padding: $space-xl $space-md;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    color: $color-yellow;
+    margin-bottom: $space-sm;
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: $font-size-body;
+    color: $color-white;
+    max-width: 800px;
+  }
+}
+
+/* SERVICES SECTION */
+.services {
+  padding: $space-xl $space-md;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    color: $color-yellow;
+    margin-bottom: $space-sm;
+    text-transform: uppercase;
+  }
+
+  ul {
+    padding-left: $space-md;
+
+    li {
+      font-family: $font-body;
+      font-size: $font-size-body;
+      color: $color-white;
+      margin-bottom: $space-xs;
+    }
+  }
+}
+
+/* CONTACT SECTION */
+.contact {
+  padding: $space-xl $space-md;
+
+  h2 {
+    font-family: $font-heading;
+    font-size: $font-size-h2;
+    font-weight: 700;
+    color: $color-yellow;
+    margin-bottom: $space-sm;
+    text-transform: uppercase;
+  }
+
+  p {
+    font-family: $font-body;
+    font-size: $font-size-body;
+    color: $color-white;
+  }
+}
+
+/* GLOBAL CENTERING  */
+.hero,
+.about,
+.services,
+.contact {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  
+}
+p {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+.card-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 15px 15px; 
+}
+.flip-card {
+  margin-left: auto;
+  margin-right: auto;
+  padding: 15px 15px;
+  flex-wrap: nowrap;
+  h2,h3,h4,h5,h6{
+    align-items: center;
+    justify-content: center;
+  }
+}
+.flip-card {
+  width: 350px;
+}
+.crew-heading {
+  text-align: center;
+  color: $color-yellow; // Use your SCSS variable for cinematic yellow
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.flip-card img {
+  width: 350px; // same as image width
+  height: 400px;
+}
+
+
+.services ul {
+  list-style: none;
+  padding-left: 0;
+}
+.flip-card {
+  border: 2px dotted gold; // or use $color-white if defined
+  border-radius: 10px;
+  padding: 1rem;
+}
+/* =========================
+   ROLE TAG STYLING
+   ========================= */
+
+.role {
+  margin-top: $space-sm;
+  text-align: center;
+  font-family: $font-body;
+}
+
+.role-tag {
+  display: inline-block;
+  padding: $space-xs $space-sm;
+  background: $color-yellow-light;
+  color: $color-blue-dark;
+  font-weight: bold;
+  font-size: $font-size-body;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-radius: $radius-sm;
+  border: 2px solid $color-yellow;
+  box-shadow: $shadow-soft;
+  transition: $transition-medium;
+  transform: translateY(0);
+}
+
+/* Hover Effects */
+.role-tag:hover {
+  background: $color-yellow;
+  color: $color-white;
+  border-color: $color-red;
+  box-shadow: $shadow-strong;
+  transform: translateY(-4px) scale(1.05);
+}

@@ -1,0 +1,28 @@
+$color-white: #ffffff;
+
+@mixin section-padding($top: 5rem, $bottom: 5rem) {
+  padding: $top 2rem $bottom 2rem;
+}
+
+@mixin cinematic-gradient($color1, $color2) {
+  background: linear-gradient(135deg, $color1, $color2);
+}
+
+@mixin paragraph-style($size: 1rem, $line: 1.6) {
+  font-size: $size;
+  line-height: $line;
+  color: $color-white;
+  opacity: 0.9;
+}
+.main-footer {
+  @include section-padding(2rem, 2rem);
+  @include cinematic-gradient(#4736df, #1a1a1a);
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  p {
+    @include paragraph-style(0.95rem, 1.4);
+    opacity: 0.7;
+    margin: 0;
+  }
+}
